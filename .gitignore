@@ -7,11 +7,6 @@ yarn.lock
 yarn-error.log
 
 # Environment Variables
-.env
-.env.local
-.env.development
-.env.test
-.env.production
 backend/.env
 backend/.env.local
 
@@ -31,7 +26,6 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # Editor directories and files
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -92,3 +86,4 @@ out/
 # Misc
 .vercel
 .turbo
+config.bat
